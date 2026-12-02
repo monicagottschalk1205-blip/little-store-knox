@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Little Store on Knox | North Kansas City Coffee</title>
+<meta name="description" content="Coffee on Knox Street in North Kansas City. Lattes, bagels, coffee cake and a brick patio. 2107 Knox St, open daily 8 am to 2 pm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f5f0df; --ink:#26331f; --green:#4a5d3f; --green-d:#2c3b27; --muted:#6a705e; --line:rgba(38,51,31,.2);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;font-size:16px;background:var(--cream);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Fraunces',serif;font-style:italic;font-weight:500;line-height:1.1;letter-spacing:-.01em}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+section{padding:96px 0}
+h2{font-size:clamp(2rem,4vw,2.9rem);margin-bottom:28px}
+h3{font-size:1.55rem;margin-bottom:14px}
+.link{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;white-space:nowrap;transition:opacity .2s}
+.link:hover{opacity:.6}
+button.link{background:none;border:0;border-bottom:1px solid currentColor;font-family:inherit;color:inherit;cursor:pointer}
+
+/* NAV */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:22px 32px;color:var(--ink);transition:background .3s,padding .3s,color .3s}
+nav.solid{background:var(--green-d);color:#fff7e7;padding:10px 32px}
+.nav-left{position:relative;display:flex;align-items:center;min-height:38px}
+.nav-addr{transition:opacity .35s ease}
+.nav-logo{position:absolute;left:0;top:50%;height:38px;transform:translateY(-50%) scale(.92);opacity:0;pointer-events:none;transition:opacity .35s ease,transform .35s ease}
+.nav-logo img{height:100%;width:auto;display:block}
+nav.solid .nav-addr{opacity:0;pointer-events:none}
+nav.solid .nav-logo{opacity:1;pointer-events:auto;transform:translateY(-50%)}
+nav .link{border:0;padding:0}
+nav ul{display:flex;gap:34px;list-style:none}
+nav ul .link{border-bottom:1px solid transparent}
+nav ul .link:hover{border-color:currentColor;opacity:1}
+
+/* HERO: photo scatter around the wordmark */
+.hero{position:relative;min-height:max(100svh,760px);overflow:hidden;display:grid;place-items:center;padding:90px 0 60px}
+.hero-mid{position:relative;z-index:2;text-align:center;max-width:430px;padding:0 20px}
+.hero-mid .eyebrow{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;margin-bottom:22px;color:var(--muted)}
+.hero-mid img{width:min(360px,70%);margin:0 auto 24px}
+.hero-mid p.lede{font-size:1rem;color:#3b4733;margin-bottom:26px}
+.hero-mid .meta{margin-top:22px;font-size:.84rem;color:var(--muted)}
+.sc{position:absolute;z-index:1;overflow:hidden;background:var(--sand,#e8dfc4);opacity:0;animation:pop .9s ease forwards}
+.sc img{width:100%;height:100%;object-fit:cover}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.sc.a{left:2%;top:13%;width:16vw;aspect-ratio:3/4;animation-delay:.1s}
+.sc.b{left:20%;top:4%;width:10vw;aspect-ratio:1;animation-delay:.25s}
+.sc.c{left:3%;top:57%;width:13vw;aspect-ratio:4/5;animation-delay:.4s}
+.sc.d{left:17%;top:63%;width:12.5vw;aspect-ratio:1;animation-delay:.55s}
+.sc.e{right:2%;top:11%;width:17vw;aspect-ratio:3/4;animation-delay:.2s}
+.sc.f{right:20.5%;top:5%;width:10vw;aspect-ratio:4/5;animation-delay:.35s}
+.sc.g{right:3%;top:60%;width:14vw;aspect-ratio:4/5;animation-delay:.5s}
+.sc.h{right:19.5%;top:68%;width:10vw;aspect-ratio:1;animation-delay:.65s}
+.sc.i{left:33%;top:79%;width:9vw;aspect-ratio:4/3;animation-delay:.7s}
+.sc.j{right:33%;top:80%;width:8vw;aspect-ratio:1;animation-delay:.8s}
+@media(min-width:901px) and (max-width:1250px){
+  .sc.a{left:2%;width:14vw}
+  .sc.b{left:17.5%;width:8.5vw}
+  .sc.c{left:2%;width:12vw}
+  .sc.d{left:14.5%;width:9vw}
+  .sc.e{right:2%;width:14vw}
+  .sc.f{right:16%;width:8vw}
+  .sc.g{right:2%;width:12vw}
+  .sc.h{right:15%;width:8.5vw}
+  .sc.i,.sc.j{display:none}
+}
+@media(max-width:900px){
+  .hero{display:block;padding:96px 18px 40px;min-height:0}
+  .hero-mid{margin:0 auto 36px}
+  .scatter{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .sc{position:static;width:auto!important;aspect-ratio:3/4!important}
+  .sc.i,.sc.j,.sc.h,.sc.b{display:none}
+}
+
+/* INTRO */
+.intro .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.intro p{max-width:30em;margin-bottom:18px;color:#3b4733}
+.intro .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.intro .pair img{width:100%;aspect-ratio:3/4;object-fit:cover}
+@media(max-width:860px){.intro .wrap{grid-template-columns:1fr;gap:40px}}
+
+/* MENU */
+.folio{border-top:1px solid var(--line)}
+.folio-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:36px}
+.folio-head h2{margin:0}
+.folio-cols{display:grid;grid-template-columns:.9fr 1fr 1fr;gap:56px;align-items:start}
+.film{position:relative;aspect-ratio:3/4;overflow:hidden}
+.film img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.film img.on{opacity:1}
+.price-group{margin-bottom:44px}
+.price-group h3{font-size:1.5rem;margin-bottom:12px}
+.price-group ul{list-style:none}
+.price-group li{display:flex;justify-content:space-between;gap:16px;font-size:.95rem;padding:3px 0}
+.price-group li span:last-child{font-variant-numeric:tabular-nums}
+.winter-list dt{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin-top:14px}
+.winter-list dd{font-family:'Fraunces',serif;font-size:1.02rem;color:#3b4733;line-height:1.4}
+.foot-note{margin-top:8px;font-size:.82rem;color:var(--muted)}
+@media(max-width:980px){.folio-cols{grid-template-columns:1fr 1fr}.folio-cols figure{grid-column:1/-1}.film{aspect-ratio:16/10}}
+@media(max-width:600px){.folio-cols{grid-template-columns:1fr;gap:0}}
+
+/* INSTAGRAM */
+.counter{background:var(--green);color:#fff7e7;padding-bottom:0;overflow:hidden}
+.counter .folio-head{align-items:end;margin-bottom:44px}
+.counter .folio-head h2{margin-bottom:10px}
+.counter .folio-head p{font-size:.95rem;opacity:.85}
+.counter .folio-head a{color:#fff7e7}
+.reel{padding:0 0 96px;overflow:hidden}
+.reel-track{display:flex;gap:18px;width:max-content;animation:reel 100s linear infinite}
+.reel:hover .reel-track{animation-play-state:paused}
+.reel a{display:block;flex:none;height:340px;aspect-ratio:4/5;overflow:hidden}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.reel a:hover img{transform:scale(1.04)}
+@keyframes reel{to{transform:translateX(calc(-50% - 9px))}}
+@media(max-width:700px){.reel a{height:260px}}
+@media(prefers-reduced-motion:reduce){.reel{overflow-x:auto}.reel-track{animation:none}}
+
+/* MERCH */
+.merch{border-top:1px solid var(--line);position:relative;overflow:hidden}
+.merch::before{content:"";position:absolute;left:-90px;top:24px;width:min(520px,70vw);aspect-ratio:1;background:url(photos/instagram-logo-green.png) center/contain no-repeat;opacity:.06;pointer-events:none}
+.merch .wrap{position:relative}
+.merch-top{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;margin-bottom:96px}
+.merch-top h2{margin-bottom:20px}
+.merch-top p{max-width:28em;color:#3b4733;margin-bottom:16px}
+.merch-top .small{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:28px}
+.merch-top figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.merch-top figcaption{margin-top:12px;font-size:.82rem;color:var(--muted)}
+.merch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-bottom:96px}
+.merch-grid .img{overflow:hidden;margin-bottom:18px}
+.merch-grid img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .9s ease}
+.merch-grid article:hover img{transform:scale(1.04)}
+.merch-grid .no{display:block;font-family:'Fraunces',serif;font-style:italic;color:var(--muted);font-size:1rem;margin-bottom:4px}
+.merch-grid h3{font-size:1.5rem;margin-bottom:4px}
+.merch-grid p{font-size:.92rem;color:var(--muted)}
+.merch-grid .ask{display:block;margin-top:14px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+.makers{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:center;padding-top:72px;border-top:1px solid var(--line)}
+.makers img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 35%}
+.makers h3{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:14px}
+.makers p{max-width:28em;color:#3b4733}
+@media(max-width:860px){.merch-top,.makers{grid-template-columns:1fr;gap:36px}.merch-top{margin-bottom:64px}.merch-grid{margin-bottom:64px}}
+@media(max-width:700px){.merch-grid{grid-template-columns:1fr;gap:44px}}
+
+/* NEIGHBORS */
+.neighbors{position:relative;background:var(--green-d);color:#fff7e7;padding:0;min-height:640px;display:flex;align-items:center;overflow:hidden}
+.nb-bg{position:absolute;inset:0}
+.nb-bg img{width:100%;height:100%;object-fit:cover;opacity:.11}
+.nb-in{position:relative;width:100%;max-width:1160px;margin:0 auto;padding:96px 32px}
+.nb-eyebrow{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;opacity:.8;margin-bottom:36px}
+.qwrap{min-height:20em}
+.q{display:none;margin:0}
+.q.on{display:block}
+.q blockquote{font-family:'Fraunces',serif;font-style:italic;font-weight:400;font-size:clamp(1.7rem,3.4vw,2.9rem);line-height:1.18;letter-spacing:-.015em;max-width:24em}
+.q blockquote .qw{display:inline-block;overflow:hidden;vertical-align:top;padding:.12em .22em .14em .08em;margin:-.12em -.22em -.14em -.08em}
+.q blockquote .qw>span{display:inline-block;transform:translateY(110%)}
+.q.on blockquote .qw>span{animation:rise .9s cubic-bezier(.16,1,.3,1) forwards;animation-delay:calc(var(--i)*28ms)}
+@keyframes rise{to{transform:none}}
+.q figcaption{margin-top:34px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;display:flex;flex-direction:column;gap:4px;opacity:0}
+.q.on figcaption{animation:fadeup .8s .35s ease forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.q figcaption b{font-weight:500}
+.q figcaption span{opacity:.65}
+.nb-nav{display:flex;align-items:center;gap:24px;margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,247,231,.2)}
+.nb-count{font-size:.85rem;letter-spacing:.1em;white-space:nowrap}
+.nb-bar{flex:1;height:1px;background:rgba(255,247,231,.2);position:relative;overflow:hidden}
+.nb-bar i{position:absolute;inset:0 auto 0 0;width:0;background:#fff7e7}
+.nb-btn{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,247,231,.5);background:transparent;color:#fff7e7;font-size:17px;cursor:pointer;transition:background .25s,color .25s}
+.nb-btn:hover{background:#fff7e7;color:var(--green-d)}
+.nb-btn:focus-visible{outline:2px solid #fff7e7;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.q blockquote .qw>span{transform:none!important}.q figcaption{opacity:1!important}}
+
+/* VISIT */
+.visit{background:var(--green-d);color:#fff7e7}
+.visit .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:72px;align-items:start}
+.visit address{font-style:normal;font-size:1.05rem;margin-bottom:22px}
+.visit dl{display:grid;grid-template-columns:auto 1fr;gap:6px 28px;margin-bottom:30px;font-size:.95rem}
+.visit dt{opacity:.7}
+.visit .row{display:flex;gap:28px;flex-wrap:wrap}
+.visit iframe{width:100%;height:420px;border:0;filter:grayscale(.35) sepia(.15)}
+@media(max-width:860px){.visit .wrap{grid-template-columns:1fr;gap:40px}}
+
+footer{background:var(--green-d);color:#fff7e7;border-top:1px solid rgba(255,247,231,.2);padding:36px 0;font-size:.82rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer .foot-logo{margin:0}
+footer img{width:84px}
+footer a{text-decoration:none;margin-left:22px;letter-spacing:.12em;text-transform:uppercase}
+
+.lb{position:fixed;inset:0;background:rgba(20,28,16,.93);z-index:100;display:none;place-items:center;padding:30px;cursor:zoom-out}
+.lb.on{display:grid}
+.lb img{max-height:92vh;max-width:100%}
+
+@media(max-width:700px){
+  section{padding:72px 0}
+  .wrap{padding:0 22px}
+  .folio-head,.counter .folio-head{flex-direction:column;align-items:flex-start;gap:14px}
+  .film{margin-bottom:32px}
+  .nb-eyebrow{letter-spacing:.16em;font-size:.7rem}
+  .qwrap{min-height:17em}
+  .nb-nav{gap:14px;margin-top:40px}
+  .nb-btn{width:42px;height:42px}
+  nav{padding:16px 22px}nav.solid{padding:12px 22px}
+  nav ul{gap:18px}
+  nav .link{font-size:.7rem;letter-spacing:.1em}
+}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity 1s ease var(--d,0ms),transform 1.1s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-left"><a class="link nav-addr" href="#visit">2107 Knox St.</a><a class="nav-logo" href="#top" aria-label="Back to top"><img src="photos/instagram-logo.png" alt="The Little Store on Knox"></a></div>
+  <ul>
+    <li><a class="link" href="#menu">Menu</a></li>
+    <li><a class="link" href="#merch">Merch</a></li>
+    <li><a class="link" href="#visit">Visit</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-mid">
+    <div class="eyebrow">North Kansas City, Missouri</div>
+    <h1><img src="photos/little-store-wordmark-dark.svg" alt="The Little Store on Knox"></h1>
+    <p class="lede">Coffee on Knox Street, in a little store with a brick patio and a few local goods inside.</p>
+    <a class="link" href="#menu">See the menu</a>
+    <div class="meta" id="status">Daily, 8 am to 2 pm</div>
+  </div>
+  <div class="scatter" aria-hidden="false">
+    <div class="sc a"><img src="photos/storefront.webp" alt="The Little Store on Knox storefront with its mint green door"></div>
+    <div class="sc b"><img src="photos/chalkboard.webp" alt="Hand-lettered open sign on the sidewalk chalkboard"></div>
+    <div class="sc c"><img src="photos/pegboard.webp" alt="Local makers' goods on the pegboard shelves"></div>
+    <div class="sc d"><img src="photos/patio.webp" alt="Brick patio tables out front"></div>
+    <div class="sc e"><img src="photos/wall-logo.webp" alt="The Little Store on Knox mural inside the shop"></div>
+    <div class="sc f"><img src="photos/seating.webp" alt="Seating room with dried flowers overhead"></div>
+    <div class="sc g"><img src="photos/shelf.webp" alt="Caps, coffee bags and hoodies on the merch wall"></div>
+    <div class="sc h"><img src="photos/window.webp" alt="The shop window decal from the inside"></div>
+    <div class="sc i"><img src="photos/counter.webp" alt="The counter and pastry case"></div>
+    <div class="sc j"><img src="photos/door.webp" alt="The mint green door at 2107"></div>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>One block north of Armour.</h2>
+      <p>We pour coffee on Knox Street, with room for a few people inside and a patio out front. While your drink's coming up, take a look at what the local makers have brought in.</p>
+      <p>Come for a latte, stay for the coffee cake, and say hi to the neighbors.</p>
+      <a class="link" href="#menu">See the menu</a>
+    </div>
+    <div class="pair reveal">
+      <img src="photos/storefront.webp" alt="The Little Store on Knox storefront with its hanging sign and brick patio" loading="lazy">
+      <img src="photos/counter.webp" alt="The counter with the pastry case and holiday garland" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="folio" id="menu">
+  <div class="wrap">
+    <div class="folio-head reveal">
+      <h2>On the menu</h2>
+      <button class="link" data-lb="photos/winter-menu.webp">Winter menu card</button>
+    </div>
+    <div class="folio-cols">
+      <figure class="film" id="film">
+        <img class="on" src="photos/gingerbread-latte.webp" alt="Latte with a gingerbread cookie on the rim">
+        <img src="photos/coffee-and-cake.webp" alt="A green layered drink in a Knox glass beside a square of cake" loading="lazy">
+        <img src="photos/iced-coffee.webp" alt="Foamy iced coffee with a pastry on a plate" loading="lazy">
+        <img src="photos/winter-counter.webp" alt="Two holiday drinks and a snowman figure on the counter" loading="lazy">
+      </figure>
+      <div>
+        <div class="price-group"><h3>Coffee</h3><ul>
+          <li><span>Espresso</span><span>$3.00</span></li>
+          <li><span>Americano</span><span>$3.00</span></li>
+          <li><span>Macchiato</span><span>$4.00</span></li>
+          <li><span>Gibraltar</span><span>$4.00</span></li>
+          <li><span>Cortado</span><span>$4.00</span></li>
+          <li><span>Flat white</span><span>$5.00</span></li>
+          <li><span>Cappuccino</span><span>$4.90</span></li>
+          <li><span>Latte</span><span>$5.00</span></li>
+          <li><span>Mocha</span><span>$5.30</span></li>
+          <li><span>Drip coffee</span><span>$3.45</span></li>
+          <li><span>Cold brew</span><span>$5.30</span></li>
+        </ul></div>
+        <div class="price-group"><h3>Tea &amp; cocoa</h3><ul>
+          <li><span>Chai latte</span><span>$5.30</span></li>
+          <li><span>Matcha latte</span><span>$5.30</span></li>
+          <li><span>London Fog</span><span>$5.50</span></li>
+          <li><span>Loose-leaf hot tea</span><span>$4.00</span></li>
+          <li><span>Iced tea</span><span>$4.00</span></li>
+          <li><span>Hot chocolate</span><span>$3.99</span></li>
+        </ul></div>
+      </div>
+      <div>
+        <div class="price-group"><h3>Breakfast &amp; bakery</h3><ul>
+          <li><span>Breakfast burrito</span><span>$8.00</span></li>
+          <li><span>Breakfast sandwich</span><span>$8.00</span></li>
+          <li><span>Bagel</span><span>$3.00</span></li>
+          <li><span>Quiche</span><span>$6.00</span></li>
+          <li><span>Toast</span><span>$2.80</span></li>
+          <li><span>Protein balls</span><span>$3.99</span></li>
+          <li><span>Coffee cake</span></li>
+        </ul></div>
+        <div class="price-group"><h3>Add to your drink</h3><ul>
+          <li><span>Syrup</span><span>$0.75</span></li>
+          <li><span>Alternative milk</span><span>$0.75</span></li>
+        </ul></div>
+        <div class="price-group"><h3>Winter drinks</h3>
+          <dl class="winter-list">
+            <dt>Slice Slice Baby</dt><dd>Pecan pie latte, caramel cold foam and a shortbread finish.</dd>
+            <dt>Northtown Nog</dt><dd>Locally sourced chai with eggnog.</dd>
+            <dt>Minty Grinch</dt><dd>Matcha latte with the shop's vanilla mint syrup.</dd>
+            <dt>Dasher</dt><dd>Mocha cold brew with cranberry, orange and cream.</dd>
+            <dt>Not the Gumdrop Buttons</dt><dd>Gingerbread latte with caramel cold foam.</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+    <p class="foot-note reveal">Prices from photographed shop menus. Check at the counter for today's prices and availability.</p>
+  </div>
+</section>
+
+<section class="counter" id="photos">
+  <div class="wrap">
+    <div class="folio-head reveal">
+      <div><h2>Follow us on Instagram</h2><p>Fresh pours, new bakes and what's happening on Knox, all at @littlestoreonknox.</p></div>
+      <a class="link" href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener">Follow @littlestoreonknox</a>
+    </div>
+  </div>
+  <div class="reel" aria-label="Photos from our Instagram">
+    <div class="reel-track"><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/gingerbread-latte.webp" alt="Latte with a gingerbread cookie" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/ig-iced-drinks.webp" alt="Two iced drinks with pastries" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/coffee-and-cake.webp" alt="Layered drink and cake" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/ig-smores-drink.webp" alt="Iced chocolate drink with a s'mores pastry" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/arch.webp" alt="Archway into the seating room" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/winter-counter.webp" alt="Holiday drinks on the counter" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/ig-iced-latte-hand.webp" alt="Iced latte in hand on the brick sidewalk" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/patio.webp" alt="Brick patio tables" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/iced-coffee.webp" alt="Foamy iced coffee and a pastry" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/ig-breakfast-wrap.webp" alt="Breakfast wrap with hot sauce" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/seating.webp" alt="Seating room with dried flowers" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/coffee-grinder.webp" alt="Barista filling the grinder" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/ig-latte-art.webp" alt="Latte art next to a gingerbread cookie" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/counter.webp" alt="The counter and pastry case" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/dining.webp" alt="Dining area" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener"><img src="photos/pegboard.webp" alt="Local goods on the pegboard" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/gingerbread-latte.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/ig-iced-drinks.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/coffee-and-cake.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/ig-smores-drink.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/arch.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/winter-counter.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/ig-iced-latte-hand.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/patio.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/iced-coffee.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/ig-breakfast-wrap.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/seating.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/coffee-grinder.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/ig-latte-art.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/counter.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/dining.webp" alt="" loading="lazy"></a><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="photos/pegboard.webp" alt="" loading="lazy"></a></div>
+  </div>
+</section>
+
+<section class="merch" id="merch">
+  <div class="wrap">
+    <div class="merch-top">
+      <div>
+        <h2>Little Store merch</h2>
+        <p>Caps and hoodies, stocked on the wall by the counter. Grab one with your next latte and wear a little of Knox Street home.</p>
+        <p>Everything is on the rack inside. Just ask at the counter if you'd like to try something on.</p>
+        <div class="small">Caps &middot; Hoodies &middot; Local goods</div>
+      </div>
+      <figure>
+        <img src="photos/shelf.webp" alt="The merch wall with caps, coffee bags and hoodies on a rack" loading="lazy">
+        <figcaption>The merch wall, right by the counter.</figcaption>
+      </figure>
+    </div>
+    <div class="merch-grid">
+      <article><div class="img"><img src="photos/merch-caps.webp" alt="Northtown cap, gold embroidery on a black brim" loading="lazy"></div><span class="no">01</span><h3>Northtown Cap</h3><p>Gold embroidery on a black brim.</p><span class="ask">Ask at the counter</span></article>
+      <article><div class="img"><img src="photos/little-store-cap.webp" alt="Little Store cap, cream crown and a red bill" loading="lazy"></div><span class="no">02</span><h3>Little Store Cap</h3><p>Cream crown and a red bill.</p><span class="ask">Ask at the counter</span></article>
+      <article><div class="img"><img src="photos/merch-hoodie.webp" alt="Little Store hoodie, dark pullover with the shop patch" loading="lazy"></div><span class="no">03</span><h3>Little Store Hoodie</h3><p>Dark pullover with the shop patch.</p><span class="ask">Ask at the counter</span></article>
+    </div>
+    <div class="makers">
+      <img src="photos/pegboard.webp" alt="Pins, earrings and glassware from local makers on the pegboard shelves" loading="lazy">
+      <div>
+        <h3>Made by neighbors.</h3>
+        <p>The pegboard by the door is stocked with pins, earrings, glassware and more from local makers. It changes all the time, so there's always something new to find while your drink's coming up.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="neighbors" id="reviews">
+  <div class="nb-bg" aria-hidden="true"><img src="photos/patio.webp" alt=""></div>
+  <div class="nb-in">
+    <p class="nb-eyebrow">From the neighbors &middot; 4.6 on Google</p>
+    <div class="qwrap" id="qwrap">
+      <figure class="q on"><blockquote>&ldquo;Cute little coffee shop with amazing service! Leah easily accommodated my request for a less sweet cinnamon toast crunch latte with a smile.&rdquo;</blockquote><figcaption><b>Google review</b><span>Cinnamon toast crunch latte</span></figcaption></figure>
+      <figure class="q"><blockquote>&ldquo;Coffee cake &amp; bagels were delicious.&rdquo;</blockquote><figcaption><b>Madison</b><span>Google review</span></figcaption></figure>
+      <figure class="q"><blockquote>&ldquo;They get fun and creative with specialty drinks each season/month.&rdquo;</blockquote><figcaption><b>Amanda</b><span>Google review</span></figcaption></figure>
+      <figure class="q"><blockquote>&ldquo;Adorable little neighborhood shop. I sat outside on the patio and it was delightful, quiet, and pleasant. If I lived in the neighborhood, I'd be in almost every day!&rdquo;</blockquote><figcaption><b>Google review</b><span>Latte and a muffin on the patio</span></figcaption></figure>
+      <figure class="q"><blockquote>&ldquo;The Little Store on Knox is pure magic! My absolute favorite treat here is their iced vanilla latte with cinnamon. The staff is always so warm, friendly, and genuinely fun to chat with.&rdquo;</blockquote><figcaption><b>Google review</b><span>Iced vanilla latte with cinnamon</span></figcaption></figure>
+    </div>
+    <div class="nb-nav">
+      <span class="nb-count"><b id="qNow">01</b> / 05</span>
+      <div class="nb-bar"><i id="qBar"></i></div>
+      <button class="nb-btn" id="qPrev" aria-label="Previous review">&larr;</button>
+      <button class="nb-btn" id="qNext" aria-label="Next review">&rarr;</button>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Stop by</h2>
+      <address>The Little Store on Knox<br>2107 Knox St<br>North Kansas City, MO 64116</address>
+      <dl>
+        <dt>Hours</dt><dd>Daily, 8 am to 2 pm</dd>
+        <dt>Phone</dt><dd><a href="tel:+18168772682">(816) 877-2682</a></dd>
+        <dt>Instagram</dt><dd><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener">@littlestoreonknox</a></dd>
+      </dl>
+      <div class="row">
+        <a class="link" href="https://www.google.com/maps/dir/?api=1&destination=The+Little+Store+on+Knox%2C+2107+Knox+St%2C+North+Kansas+City%2C+MO" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <div class="reveal">
+      <iframe title="Map to The Little Store on Knox" loading="lazy" src="https://maps.google.com/maps?q=The+Little+Store+on+Knox,+2107+Knox+St,+North+Kansas+City,+MO+64116&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="foot-logo" href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener" aria-label="The Little Store on Knox on Instagram"><img src="photos/instagram-logo.png" alt="The Little Store on Knox"></a>
+    <div><a href="https://www.instagram.com/littlestoreonknox/" target="_blank" rel="noopener">Instagram</a><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<div class="lb" id="lb"><img alt=""></div>
+
+<script>
+(function(){
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),h=n.getHours()+n.getMinutes()/60;
+  document.getElementById('status').textContent=(h>=8&&h<14)?'Open now, until 2 pm':'Daily, 8 am to 2 pm';
+})();
+(function(){var f=document.querySelectorAll('#film img'),i=0;if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;setInterval(function(){f[i].classList.remove('on');i=(i+1)%f.length;f[i].classList.add('on')},4200)})();
+var nav=document.getElementById('nav');
+addEventListener('scroll',function(){nav.classList.toggle('solid',scrollY>40)},{passive:true});
+var lb=document.getElementById('lb');
+document.querySelectorAll('[data-lb]').forEach(function(b){b.onclick=function(){lb.querySelector('img').src=b.dataset.lb;lb.classList.add('on')}});
+lb.onclick=function(){lb.classList.remove('on')};
+addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
+// reviews: one quote at a time
+(function(){
+  var qs=[].slice.call(document.querySelectorAll('.q')),now=document.getElementById('qNow'),bar=document.getElementById('qBar'),box=document.querySelector('.neighbors');
+  if(!qs.length)return;
+  var cur=0,raf=null,start=0,DUR=8000,durs=[],paused=false,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  qs.forEach(function(q){var bq=q.querySelector('blockquote'),words=bq.textContent.trim().split(/\s+/);durs.push(Math.min(4800,2800+words.length*150));bq.setAttribute('aria-label',words.join(' '));bq.textContent='';
+    words.forEach(function(w,i){var o=document.createElement('span');o.className='qw';o.setAttribute('aria-hidden','true');o.style.setProperty('--i',i);var n=document.createElement('span');n.textContent=w;o.appendChild(n);bq.appendChild(o);if(i<words.length-1)bq.appendChild(document.createTextNode(' '))})});
+  function tick(t){if(!start)start=t;if(!paused){var p=Math.min((t-start)/DUR,1);bar.style.width=p*100+'%';if(p>=1){go(cur+1);return}}else{start=t-(parseFloat(bar.style.width||0)/100)*DUR}raf=requestAnimationFrame(tick)}
+  function go(i){qs[cur].classList.remove('on');cur=(i+qs.length)%qs.length;void qs[cur].offsetWidth;qs[cur].classList.add('on');now.textContent=String(cur+1).padStart(2,'0');DUR=durs[cur];bar.style.width='0%';start=0;if(raf)cancelAnimationFrame(raf);if(!reduce)raf=requestAnimationFrame(tick)}
+  document.getElementById('qNext').onclick=function(){go(cur+1)};
+  document.getElementById('qPrev').onclick=function(){go(cur-1)};
+  box.addEventListener('mouseenter',function(){paused=true});box.addEventListener('mouseleave',function(){paused=false});
+  new IntersectionObserver(function(es,io){if(es[0].isIntersecting){go(0);io.disconnect()}},{threshold:.35}).observe(box);
+})();
+// scroll reveal: every section eases into place as you scroll
+(function(){
+  function add(sel,step){document.querySelectorAll(sel).forEach(function(el,i){el.classList.add('reveal');if(step)el.style.setProperty('--d',(i*step)+'ms')})}
+  add('.intro .wrap>*',150);
+  add('.folio-head');
+  add('.folio-cols>*',140);
+  add('.foot-note');
+  add('.reel');
+  add('.merch-top>*',160);
+  add('.merch-grid>article',140);
+  add('.makers>*',160);
+  add('.nb-in');
+  add('.visit .wrap>*',160);
+  add('footer .wrap');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
